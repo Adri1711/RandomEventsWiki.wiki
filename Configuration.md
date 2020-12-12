@@ -1,4 +1,4 @@
-![](https://imgur.com/VQJkEXU.png)
+
 ***
 
 * `bypassWorldGuard` : If you dont want to create regions for "build:true" you can put this to true and NonSquareMines will manage the regions of the mines itself and will allow to mine to players that have permission for the mine even if the region is set to build false
