@@ -1,3 +1,4 @@
+## Config
 
 ***
 
@@ -282,3 +283,37 @@ mysql:
 
 ```
 </details>
+
+## Placeholders for PlaceholderAPI
+
+```
+%randomevents_total_tries%
+%randomevents_total_wins%
+%randomevents_tries_game_<minigame>%
+%randomevents_wins_game_<minigame>%
+Where <minigame> should be replaced for the code of the minigame you want to show. These are the codes for the minigames:
+
+Battle Royale -> BR
+Battle Royale Team 2 -> BRT2
+Knight Battle Royale -> LJ
+Top Killer -> TKLL
+Top Killer Team 2 -> TKLLT2
+Knockback Duel -> KBD
+Escape Arrow -> EARR
+Gem Crawler -> GEMC
+Bomb Tag -> BOMB
+Boat Run -> BOAT_RUN
+Escape From Beast -> ESCAPE_FROM_BEAST
+Race -> RACE
+TNT Run -> TNTRUN
+Spleef -> SPLEEF
+Splegg -> SPLEGG
+One in the chamber -> OITC
+Horse Run -> HORSE_RUN
+Skywars -> SW
+Team Skywars -> TSW
+Survival Games -> SG
+Team Survival Games -> TSG
+
+Example: %randomevents_tries_game_ESCAPE_FROM_BEAST%
+```
