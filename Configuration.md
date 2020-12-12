@@ -291,7 +291,8 @@ mysql:
 %randomevents_total_wins%
 %randomevents_tries_game_<minigame>%
 %randomevents_wins_game_<minigame>%
-Where <minigame> should be replaced for the code of the minigame you want to show. These are the codes for the minigames:
+Where <minigame> should be replaced for the code 
+of the minigame you want to show. These are the codes for the minigames:
 
 Battle Royale -> BR
 Battle Royale Team 2 -> BRT2
