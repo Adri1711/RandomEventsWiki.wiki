@@ -1,11 +1,16 @@
 
 ***
 
+## **Commands Menu**
+
+![](https://imgur.com/YX1y0Hi.png)
+![](https://imgur.com/XUy2NdV.png)
+![](https://imgur.com/NVY1Bxp.png)
+
 ## **Creation Menu**
 
 ### Event Creation
 
-![](https://imgur.com/jo4u4mG.png)
 
 
 
