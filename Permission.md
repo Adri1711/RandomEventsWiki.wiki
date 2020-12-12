@@ -13,7 +13,7 @@
 * **`revent stats`**
     * randomevent.stats
 * **`revent stats <player>`**
-    *randomevent.stats.other
+    * randomevent.stats.other
 * **`revent forcestop`**
     * randomevent.admin.forcestop
 * **`revent spawnset`**
