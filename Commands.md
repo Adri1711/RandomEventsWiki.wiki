@@ -10,44 +10,44 @@
 * **`revent`**
     * Shows the help menu
 * **`revent join <password>`**
-    * Shows the list of mines
+    * It is used when you click in the alert on the chat, command to make the user join the event
 * **`revent tjoin <password>`**
-    * Toggle vanish on a mine
+    *  It is used when you click in the alert on the chat, command to make the user join the tournament
 * **`revent leave`**
-    * Teleports to a mine
+    * Leave the event
 * **`revent tleave`**
-    * Shows the info of a mine
+    * Leave the tournament
 * **`revent stats`**
-    * Begin the creation of a mine
+    * Shows the GUI for your stats
 * **`revent stats <player>`**
-    * Edits a mine
+    * Shows the GUI for the stats of the player
 * **`revent forcestop`**
-    * Select the mine region with WorldEdit
+    * Force the stop of an event if it has begun
 * **`revent spawnset`**
-    * Cover all reset blocks with the block you have in your hand (it might be useful sometimes :D )
+    * Set the spawn where players will go back from the event if 'useLastLocation' config is not enabled when it finish
 * **`revent tspawnset`**
-    * Force the reset of a mine
+    *  Set the spawn where players will go back from the tournament if 'useLastLocation' config is not enabled when it finish
 * **`revent matches`**
-    * Disables a mine
+    * Shows the matches available with their ID
 * **`revent begin `**
-    * Enables a mine if it has been disabled
+    * Force the beginning of a random event
 * **`revent begin <number>`**
-    * Convert all the mines from MineResetLite to NonSquareMines
+    * Force the beginning of a specific event
 * **`revent tbegin`**
-    * Reload the plugin
+    * Force the beginning of a tournament
 * **`revent ban <player> <time>`**
-    * Reload the plugin
+    * Ban a player from Random Events
 * **`revent unban <player>`**
-    * Reload the plugin
+    * Unban a player from Random Events
 * **`revent create`**
-    * Reload the plugin
+    * Start the creation of an event
 * **`revent edit <number>`**
-    * Reload the plugin
+    * Start the edition of an event
 * **`revent cancel`**
-    * Reload the plugin
+    * Cancels the edition/creation of an event
 * **`revent  schedule <monday:tuesday...> <hour> <minute>`**
-    * Reload the plugin
+    * Schedule a random event
 * **`revent  schedule <monday:tuesday...> <hour> <minute> <number>`**
-    * Reload the plugin
+    * Schedule a specific event
 * **`revent  reload`**
-    * Reload the plugin
+    * Reloads the plugin
