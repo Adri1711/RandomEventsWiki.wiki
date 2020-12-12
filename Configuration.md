@@ -1,32 +1,86 @@
 
 ***
 
-* `bypassWorldGuard` : If you dont want to create regions for "build:true" you can put this to true and NonSquareMines will manage the regions of the mines itself and will allow to mine to players that have permission for the mine even if the region is set to build false
+* `debugMode` : Allows debug mode in case you need information useful for the developer to solve your problem
 
-* `secondsToCheckResets` : Number of seconds to check if a mine is ready to reset. If the mine has reached the time reset or the percentage mined you configured for each mine.
+* `secondsTimer` : Seconds to check if the probability match for a random event
 
-* `secondsToUpdateSigns` : Number of seconds to update all signs and holographics
+* `secondsCheckPlayers` : Seconds to check if the minimum players is fulfilled to begin the match
 
-* `materialForMine` : Block that will be used to mark the 'mining blocks' when creating a Mine. See tutorial on media section
+* `probabilityRandomEvent` : Percentage of probability to spawn a random event each time the timer is fired
 
-* `autoDisappearPlacedBlocks` : Auto remove blocks player puts on a mine region
+* `probabilityRandomEventTournament` : Probability that the spawned random event is a tournament
 
-* `dropDisappearedPlacedBlocks` : Drop instead of disappear blocks. Only works if `autoDisappearPlacedBlocks` is enabled
+* `useLastLocation` : Teleport to the last location instead of spawn of the plugin
 
-* `secondsToDisappearBlocks` : Seconds to make blocks  placed dissapear when `autoDisappearPlacedBlocks` is enabled
+* `numberOfTriesBeforeCancelling` : Number of annoucements the random event will do before being cancelled for lack of players
 
-* `whitelistBlocksDisappear` : List of blocks whitelisted to avoid them from disappearing when `autoDisappearPlacedBlocks` is enabled
+* `forceEmptyInventoryToJoin` : Force Empty Inventory to Join the RandomEvents
 
-* `blacklistBlocksPlace` : List of blocks blcacklisted to avoid them from being placed on mine region
-  
-* `asyncResetMine` : Configuration to make mine resets async to avoid lag spikes on resets when you have large mines. Recommended: `true`.
+* `inventoryManagement` : If false, the plugin will not manage the items so players will join with own items and can lose them there. RECOMMENDED <true>
 
-* `blocksResetsPerTask` : Number of blocks that will reset per `ticksDelayPerTask` when `asyncResetMine` is enabled.
+* `dropItemsAfterDie` : Drops items after dying in a minigame
 
-* `ticksDelayPerTask` : Ticks for making each reset task when `asyncResetMine` is enabled.
+* `numberOfGems` : Number of gems to win in gem crawler minigame
 
-* `layouts` : List of layouts for Signs and Holographics. See [Placeholders section](https://github.com/Adri1711/NonSquareMinesWiki/wiki/Placeholders)
- 
+* `numberOfSecondsWithGems` : Number of seconds you have to save the gems to win in gem crawler minigame
+
+* `warmupTimeTNTRUN` : Seconds to begin TNT_RUN so TNT will begin to disappear
+
+* `secondsToStartMatch` : Seconds to begin the match when the min players are fulfilled (minimum 3 seconds)
+
+* `highestPriorityDamageEvents` : Highest priority level of events. Enable this to bypass damage protection of faction plugins for example.
+
+* `optionalTitles` : Optional titles for some messages such as the seconds remaining to begin a match, turn this to true if you want to see titles instead of messages in chat.
+
+* `maxItemOnChests` : Maximum items in chests on Survival Games or Skywars minigames
+
+* `minItemOnChests` : Minimum items in chests on Survival Games or Skywars minigames
+
+* `showBorders` : Show world border in some minigames
+
+* `useParticles` : Use particles in some minigames
+<details> 
+<summary>See all particles available</summary>
+```
+EXPLOSION_NORMAL  || EXPLOSION_LARGE    ||  EXPLOSION_HUGE    ||  FIREWORKS_SPARK
+WATER_BUBBLE      || WATER_SPLASH       ||  WATER_WAKE        ||  SUSPENDED
+SUSPENDED_DEPTH   || CRIT               ||  CRIT_MAGIC        ||  SMOKE_NORMAL
+SMOKE_LARGE       || SPELL              ||  SPELL_INSTANT     ||  SPELL_MOB
+SPELL_MOB_AMBIENT || SPELL_WITCH        ||  DRIP_WATER        ||  DRIP_LAVA
+VILLAGER_ANGRY    || VILLAGER_HAPPY     ||  TOWN_AURA         ||  NOTE
+PORTAL            || ENCHANTMENT_TABLE  ||  FLAME             ||  LAVA
+CLOUD             || REDSTONE           ||  SNOWBALL          ||  SNOW_SHOVEL
+SLIME             || HEART              ||  BARRIER           ||  ITEM_CRACK
+BLOCK_CRACK       || BLOCK_DUST         ||  WATER_DROP        ||  MOB_APPEARANCE
+DRAGON_BREATH     || END_ROD            ||  DAMAGE_INDICATOR  ||  SWEEP_ATTACK
+```
+</details>
+
+* `particleDeath` : 
+
+* `particleTNTTag` : 
+
+* `particle.type` : 
+
+* `tournament` : 
+
+* `probabilityPowerUp` : 
+
+* `minPlayers` : 
+
+* `idleTimeForDamage` : 
+
+* `commandsOnUserJoin` : 
+
+* `commandsOnMatchBegin` : 
+
+* `allowedCmds` : 
+
+* `spawn` : 
+
+* `mysql` : 
+
 
 ***
 <details> 
