@@ -40,46 +40,71 @@
 * `showBorders` : Show world border in some minigames
 
 * `useParticles` : Use particles in some minigames
-<details> 
-<summary>See all particles available</summary>
-```
-EXPLOSION_NORMAL  || EXPLOSION_LARGE    ||  EXPLOSION_HUGE    ||  FIREWORKS_SPARK
-WATER_BUBBLE      || WATER_SPLASH       ||  WATER_WAKE        ||  SUSPENDED
-SUSPENDED_DEPTH   || CRIT               ||  CRIT_MAGIC        ||  SMOKE_NORMAL
-SMOKE_LARGE       || SPELL              ||  SPELL_INSTANT     ||  SPELL_MOB
-SPELL_MOB_AMBIENT || SPELL_WITCH        ||  DRIP_WATER        ||  DRIP_LAVA
-VILLAGER_ANGRY    || VILLAGER_HAPPY     ||  TOWN_AURA         ||  NOTE
-PORTAL            || ENCHANTMENT_TABLE  ||  FLAME             ||  LAVA
-CLOUD             || REDSTONE           ||  SNOWBALL          ||  SNOW_SHOVEL
-SLIME             || HEART              ||  BARRIER           ||  ITEM_CRACK
-BLOCK_CRACK       || BLOCK_DUST         ||  WATER_DROP        ||  MOB_APPEARANCE
-DRAGON_BREATH     || END_ROD            ||  DAMAGE_INDICATOR  ||  SWEEP_ATTACK
-```
-</details>
+    <details> 
+    <summary>See all particles available</summary>
 
-* `particleDeath` : 
+    ```
 
-* `particleTNTTag` : 
+    EXPLOSION_NORMAL  || EXPLOSION_LARGE    ||  EXPLOSION_HUGE    ||  FIREWORKS_SPARK
+    WATER_BUBBLE      || WATER_SPLASH       ||  WATER_WAKE        ||  SUSPENDED
+    SUSPENDED_DEPTH   || CRIT               ||  CRIT_MAGIC        ||  SMOKE_NORMAL
+    SMOKE_LARGE       || SPELL              ||  SPELL_INSTANT     ||  SPELL_MOB
+    SPELL_MOB_AMBIENT || SPELL_WITCH        ||  DRIP_WATER        ||  DRIP_LAVA
+    VILLAGER_ANGRY    || VILLAGER_HAPPY     ||  TOWN_AURA         ||  NOTE
+    PORTAL            || ENCHANTMENT_TABLE  ||  FLAME             ||  LAVA
+    CLOUD             || REDSTONE           ||  SNOWBALL          ||  SNOW_SHOVEL
+    SLIME             || HEART              ||  BARRIER           ||  ITEM_CRACK
+    BLOCK_CRACK       || BLOCK_DUST         ||  WATER_DROP        ||  MOB_APPEARANCE
+    DRAGON_BREATH     || END_ROD            ||  DAMAGE_INDICATOR  ||  SWEEP_ATTACK
 
-* `particle.type` : 
+    ```
+    </details>
 
-* `tournament` : 
+* `particleDeath` : Particle used when a player dies
 
-* `probabilityPowerUp` : 
+* `particleTNTTag` : Particle used by the tnt holder in TNT Tag minigame
 
-* `minPlayers` : 
+* `particle.type` : Defines the effect that the particle will make
 
-* `idleTimeForDamage` : 
+    <details> 
+    <summary>See all particles available</summary>
 
-* `commandsOnUserJoin` : 
+    ```
+    blackSun(radius, radiusRate, rate, rateChange)    
+    circle(radius, rate)                               
+    crescent(radius, rate)                            
+    cylinder(height, radius, rate)                      
+    diamond(radiusRate, rate, height)                   
+    ellipse(radius, radius2, rate)                  
+    eye(radius, radius2, rate, extension)              
+    filledCircle(radius, rate, radiusRate)              
+    illuminati(size, extension)                        
+    infinity(radius, rate)                             
+    ring(rate, radius, radius2)                      
+    sphere(radius, rate)                                
+    meguminExplosion(size)    
+    Use RANDOM to spawn one of the effects at a time randomly   
 
-* `commandsOnMatchBegin` : 
+    ```
+    </details>
 
-* `allowedCmds` : 
+* `tournament` : Tournament configuration section
 
-* `spawn` : 
+* `probabilityPowerUp` : Probability to spawn a power up of resistance in arrow rain games
 
-* `mysql` : 
+* `minPlayers` : Minimum amount of players to begin checking for random events
+
+* `idleTimeForDamage` : Seconds for several minigames to damage all players if they are not attacking each other
+
+* `commandsOnUserJoin` : Commands that will be done each time a user join a random event, use it in case you need to get the god mode off, to set the gamemode to survival, etc
+
+* `commandsOnMatchBegin` : Commands that will be done when the match begin for all players, use it in case you need to get the god mode off, to set the gamemode to survival, etc
+
+* `allowedCmds` : Allowed cmds in matchs. (DONT USE CAPS HERE)
+
+* `spawn` : Spawn configuration section, you can set the spawn with /revent spawnset
+
+* `mysql` : MySQL section configuration. Enable MySQL to have statistics of the games!
 
 
 ***
