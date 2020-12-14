@@ -1,5 +1,7 @@
 ![](https://imgur.com/ffJp5Vb.png)
 
+Wiki updated with version 1.9
+
 # **Summary**
 
 What is RandomEvents? RandomEvents is a plugin that spawns random minigames for all players to enter just clicking in the alert of the chat, easy, funny and rewarded!
