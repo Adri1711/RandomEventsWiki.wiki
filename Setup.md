@@ -12,3 +12,46 @@ To cancel the creation/edition of an event just put _999_ and confirm it or use 
 
 To save it use _997_ and then put _Y_ to confirm the creation/edition of the match.
 
+ ➼ [Battle Royale](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Battle-Royale)
+
+ ➼ [Team Battle Royale](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Team-Battle-Royale)
+
+ ➼ [Knights Battle](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Knight-Battle)
+
+ ➼ [Top Killer](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Top-Killer)
+
+ ➼ [Team Top Killer](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Team-Top-Killer)
+
+ ➼ [Knockback Duel](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Knockback-Duel)
+
+ ➼ [Arrow Rain](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Arrow-Rain)
+
+ ➼ [Gem Crawler](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Gem-Crawler)
+
+ ➼ [TNT Run](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-TNT-Run)
+
+ ➼ [TNT Tag](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-TNT-Tag)
+
+ ➼ [Boat Run](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Boat-Run)
+
+ ➼ [Horse Run](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Horse-Run)
+
+ ➼ [Race](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Race)
+
+ ➼ [Run from the Beast](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Run-from-the-Beast)
+
+ ➼ [One in the Chamber](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-One-in-the-Chamber)
+
+ ➼ [Spleef](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Spleef)
+
+ ➼ [Splegg](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Splegg)
+
+ ➼ [Survival Games](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Survival-Games)
+
+ ➼ [Team Survival Games](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Team-Survival-Games)
+
+ ➼ [Skywars](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Skywars)
+
+ ➼ [Team Skywars](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Team-Skywars)
+
+
