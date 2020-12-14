@@ -8,7 +8,9 @@
 
 ## **Creation Menu**
 
-### Event Creation
+![](https://imgur.com/XDzBLU8.png)
+
+![](https://imgur.com/U8RzzvI.png)
 
 
 
