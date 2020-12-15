@@ -6,6 +6,7 @@
 * [Configuration](https://github.com/Adri1711/RandomEventsWiki/wiki/Configuration)
     * [Placeholders](https://github.com/Adri1711/RandomEventsWiki/wiki/Configuration#placeholders-for-placeholderapi)
 * [Media](https://github.com/Adri1711/RandomEventsWiki/wiki/Media)
+    * [Commands Menu](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#commands-menu)
     * [Creation Menu](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#creation-menu)
     * [Lucky Chest Creation](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#lucky-chest-of-mine-creation)
     * [How to setup a sign](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#how-to-setup-a-sign)
