@@ -1,5 +1,5 @@
 * [Home](https://github.com/Adri1711/RandomEventsWiki/wiki)
-* [API](https://github.com/Adri1711/RandomEventsWiki/API)
+* [API](https://github.com/Adri1711/RandomEventsWiki/wiki/API)
 * [Features](https://github.com/Adri1711/RandomEventsWiki/wiki/Features)
 * [Commands](https://github.com/Adri1711/RandomEventsWiki/wiki/Commands)
 * [Permissions](https://github.com/Adri1711/RandomEventsWiki/wiki/Permission)
