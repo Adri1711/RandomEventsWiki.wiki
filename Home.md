@@ -17,7 +17,5 @@ This plugin has compatibility for **CrackShot** and **Quests**
 # **Support**
 
 If you still have any doubt even with the wiki, you can access the discord for more help! _**Click the image to join**_ 
-<div align="center">
-<a href="https://discord.com/invite/a2npuXM"><img src="https://imgur.com/Uo58cRp.png" /></a>
-</div>
+
 
