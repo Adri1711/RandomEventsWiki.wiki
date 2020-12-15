@@ -4,7 +4,7 @@
 * [Commands](https://github.com/Adri1711/RandomEventsWiki/wiki/Commands)
 * [Permissions](https://github.com/Adri1711/RandomEventsWiki/wiki/Permission)
 * [Configuration](https://github.com/Adri1711/RandomEventsWiki/wiki/Configuration)
-    * [Placeholders](https://github.com/Adri1711/RandomEventsWiki/wiki/Placeholders)
+    * [Placeholders](https://github.com/Adri1711/RandomEventsWiki/wiki/Configuration#placeholders-for-placeholderapi)
 * [Media](https://github.com/Adri1711/RandomEventsWiki/wiki/Media)
     * [Creation Menu](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#creation-menu)
     * [Lucky Chest Creation](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#lucky-chest-of-mine-creation)
