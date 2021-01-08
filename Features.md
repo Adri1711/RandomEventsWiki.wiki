@@ -1,5 +1,3 @@
-# Features
-
 ![](https://imgur.com/VbCtSnb.png)
 
 
