@@ -1,5 +1,8 @@
 # Features
 
+![](https://imgur.com/VbCtSnb.png)
+
+
 * _Easy and interactive creation of arenas for events._
 * _**Clickable alerts** in chat to join the events._
 * _Inventory management. Stores in JSON files the inventory of the users that join to recover it after the event ends. Experience will not be lost too._
@@ -12,7 +15,7 @@
 * _**Quests** compatibility to create win Random Events or participating in them quests._
 * _Complete particle system to add cool effects for the minigames._
 
-![](https://imgur.com/38F7HOp.png)
+![](https://imgur.com/ePhKi4Y.png)
 
 There are several minigames you can configure and more are coming soon.
 
