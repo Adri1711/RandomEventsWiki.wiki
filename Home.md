@@ -1,4 +1,4 @@
-![](https://imgur.com/ffJp5Vb.png)
+![](https://imgur.com/HoJrP13.png)
 
 Wiki updated with version 1.9
 
