@@ -1,4 +1,4 @@
-![](https://imgur.com/JyhOXVL.png)
+![](https://imgur.com/bpGsOsd.png)
 
 ## Aliases
 
