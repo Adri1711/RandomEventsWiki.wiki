@@ -28,7 +28,6 @@
     * [Skywars](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Skywars)
     * [Team Skywars](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Team-Skywars)
     * [Water drop](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Water-Drop-(Dropper))
-
 * [Media](https://github.com/Adri1711/RandomEventsWiki/wiki/Media)
     * [Commands Menu](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#commands-menu)
     * [Creation Menu](https://github.com/Adri1711/RandomEventsWiki/wiki/Media#creation-menu)
