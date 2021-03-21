@@ -54,4 +54,18 @@ To save it use _997_ and then put _Y_ to confirm the creation/edition of the mat
 
  ➼ [Team Skywars](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Team-Skywars)
 
+ ➼ [Water drop](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Water-Drop-(Dropper))
+ 
+ ➼ [Quakecraft](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Quakecraft)
+
+ ➼ [KoTH](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-KoTH)
+
+ ➼ [Fish Slap](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Fish-slap)
+
+ ➼ [Hoe hoe hoe](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Hoe-hoe-hoe)
+
+ ➼ [Splatoon](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Splatoon)
+
+ ➼ [Bombardment](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Bombardment)
+
 
