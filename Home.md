@@ -1,6 +1,6 @@
 ![](https://imgur.com/HoJrP13.png)
 
-Wiki updated with version 1.9
+Wiki updated with version 1.9 (Minigames up to 2.0)
 
 # **Summary**
 
