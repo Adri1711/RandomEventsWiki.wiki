@@ -122,11 +122,21 @@
 
 debugMode: false
 
+useEncoding: 'UTF-8'
+
+cmdAlias: 'revent'
+
 #Seconds to check if the probability match for a random event
 secondsTimer: 60
 
 #Seconds to check if the minimum players is fulfilled to begin the match
 secondsCheckPlayers: 15
+
+#Minimum amount of players to begin checking for random events
+minPlayers: 40
+
+#Minimum time to begin the match if the min players are already inside
+minNumberOfTriesBeforeBeginning: 0
 
 # Percentage of probability to spawn a random event each time the timer is fired
 probabilityRandomEvent: 5
@@ -139,6 +149,12 @@ useLastLocation: false
 
 #Number of annoucements the random event will do before being cancelled for lack of players
 numberOfTriesBeforeCancelling: 10
+
+#If true you will only be able to join by clicking on the alert, if false you can do /revent join to join an event
+needPasswordToJoin: true
+
+#Advanced spectator mode
+advancedSpectatorMode: false
 
 #Force Empty Inventory to Join the RandomEvents
 forceEmptyInventoryToJoin: false
@@ -177,8 +193,14 @@ minItemOnChests: 3
 #Show world border in some minigames
 showBorders: false
 
+#Use scoreboard in some minigames
+useScoreboard: true
+
 #Use particles in some minigames
 useParticles: false
+
+#Cooldown for users that doesnt have the cooldown bypass permission for beginning a Random Event without using credits in /revent gui ( On seconds )
+cooldownUsersBeginEvents: 3600
 
 #Allowed configurable particles ->
 #EXPLOSION_NORMAL  || EXPLOSION_LARGE    ||  EXPLOSION_HUGE    ||  FIREWORKS_SPARK
@@ -196,20 +218,20 @@ particleDeath: 'EXPLOSION_NORMAL'
 particleTNTTag: 'REDSTONE'
 
 #Particles forms:
-#blackSun(radius, radiusRate, rate, rateChange)
-#circle(radius, rate)                            
-#crescent(radius, rate)                        
-#cylinder(height, radius, rate)                  
-#diamond(radiusRate, rate, height)                
-#ellipse(radius, radius2, rate)              
-#eye(radius, radius2, rate, extension)          
-#filledCircle(radius, rate, radiusRate)          
-#illuminati(size, extension)                    
-#infinity(radius, rate)                          
-#ring(rate, radius, radius2)                  
-#sphere(radius, rate)                            
-#meguminExplosion(size)
-#Use RANDOM to spawn one of the effects at a time randomly
+#blackSun(radius, radiusRate, rate, rateChange)    
+#circle(radius, rate)                               
+#crescent(radius, rate)                            
+#cylinder(height, radius, rate)                      
+#diamond(radiusRate, rate, height)                   
+#ellipse(radius, radius2, rate)                  
+#eye(radius, radius2, rate, extension)              
+#filledCircle(radius, rate, radiusRate)              
+#illuminati(size, extension)                        
+#infinity(radius, rate)                             
+#ring(rate, radius, radius2)                      
+#sphere(radius, rate)                                
+#meguminExplosion(size)    
+#Use RANDOM to spawn one of the effects at a time randomly    
 particle:
   type: sphere
   size: 1.0
@@ -233,25 +255,116 @@ tournament:
   minPlayers: 20
   numberOfRounds: 5
   rewards:
-     - 'eco give %player% 10000'
+      - 'eco give %player% 10000'
 
 #Probability to spawn a power up of resistance in arrow rain games
 probabilityPowerUp: 1
 
-#Minimum amount of players to begin checking for random events
-minPlayers: 40
+#Survival Games Area damage
+sgAreaDamage: 1
 
 #Seconds for several minigames to damage all players if they are not attacking each other
 idleTimeForDamage: 10
 
+#Item material for checkpoint item
+checkpointItem: 'BLAZE_ROD'
+
+#Item material for vanish item
+vanishItem: 'ENDER_EYE'
+
+#Arrow damage in arrow rain minigame
+arrowRainDamage: 10
+
+#Enable getting snowballs that will break the floor on spleef
+snowballSpleef: false
+
+#Enable this to make a player lose when they fall into water in knockback duel minigames
+waterKillKnockbackDuel: false
+
+#Enable this to make a player lose when they fall into water in survival games minigames
+waterKillSG: false
+
+#Enable this to make a player lose when they fall into water in skywars minigames
+waterKillSW: false
+
+#Speed duration on seconds for tnttag
+speedDuration: 100
+
+#Lvl of the speed for the runners on tnttag
+tntTagSpeedRunners: 3
+
+#Lvl of the speed for the holder of the tnt on tnttag
+tntTagSpeedHolder: 6
+
+#Paint games give default weapon so you dont need to put it in the kit
+paintGiveDefaultWeapon: true
+
+#Quake give default weapon so you dont need to put it in the kit
+quakeGiveDefaultWeapon: true
+
+#Quake shoot distance
+quakeShootDistance: 50
+
+#Cooldown to make a shoot on quake
+quakeShootCooldown: 1.5
+
+#Cooldown to make a jump on quake
+quakeJumpCooldown: 2.5
+
+#Number of blocks that are paint in the radius
+splatoonPaint: 10
+
+#Radios of blocks that are going to be painted on splatoon
+splatoonRadius: 2
+
+#Heal killer after a kill in OITC Minigame
+oitcHealAfterKill: true
+
+#Heal killer after a kill in Top Killer Minigame
+topKillerHealAfterKill: true
+
+#Cooldown before respawning again in minigames with respawn
+cooldownAfterDeath: false
+
+#Cooldown before respawning again in minigames with respawn
+cooldownAfterDeathSeconds: 4
+
+#Splatoon Egg Damage
+splatoonEggDamage: 5
+
+#Activate private chat 
+matchPrivateMatch: false
+
+#Force the players to enter the random event when its spawned
+forcePlayersToEnter: false
+
+#Force the players to enter the random event spectating ( It will works only if forcePlayersToEnter is enabled )
+forcePlayersToSpectate: false
+
+#Equilibrate teams
+equilibrateTeams: true
+
+#Force non empty teams. Only works if  equilibrateTeams is enabled
+forceNonEmptyTeams: true
+
+#Commands that will be done each time a RandomEvent is fired
+commandsOnEventFire: []
 
 #Commands that will be done each time a user join a random event, use it in case you need to get the god mode off, to set the gamemode to survival, etc
 commandsOnUserJoin:
 - 'psa %player%'
 
+#Commands that will be done each time a user leave a random event, use it in case you need to get the god mode off, to set the gamemode to survival, etc
+commandsOnUserLeave:
+- 'psa %player%'
+
 #Commands that will be done when the match begin for all players, use it in case you need to get the god mode off, to set the gamemode to survival, etc
 commandsOnMatchBegin:
 - 'god %player% off'
+
+#Commands that will be done when the match ends
+commandsOnMatchEnd:
+- 'broadcast %event% has ended'
 
 #Allowed cmds in matchs. (DONT USE CAPS HERE)
 allowedCmds:
@@ -269,7 +382,42 @@ spawn:
   z: 0.0
   pitch: 0.0
   yaw: 0.0
- 
+  
+#Use -1 to hide a stat in the GUI
+statsmenu:
+  fill: 'STAINED_GLASS_PANE'
+  size: 54
+  ALLTIME: 4
+  BR: 10
+  BRT2: 11
+  LJ: 12
+  TKLL: 13
+  TKLLT2: 14
+  KBD: 15
+  EARR: 16
+  GEMC: 19
+  BOMB: 20
+  BOAT_RUN: 21
+  HORSE_RUN: 22
+  ESCAPE_FROM_BEAST: 23
+  RACE: 24
+  TNTRUN: 25
+  SPLEEF: 28
+  SPLEGG: 29
+  OITC: 30
+  SG: 31
+  TSG: 32
+  SW: 33
+  TSW: 34
+  ANVIL_SPLEEF: 38
+  WDROP: 39
+  QUAKE: 40
+  PBALL: 41
+  KOTH: 42
+  FISHSLAP: 43
+  HOE: 37
+  SPLATOON: 44
+  BOMBARDMENT: 49
 
 #Enable MySQL to have statistics of the games!
 mysql:
@@ -280,6 +428,9 @@ mysql:
   database: database
   username: user
   password: password
+  maxLifeTime: 45000 #DONT TOUCH IF YOU DONT KNOW WHAT YOU ARE DOING
+
+
 
 ```
 </details>
