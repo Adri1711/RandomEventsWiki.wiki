@@ -29,6 +29,7 @@
     * [Team Skywars](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Team-Skywars)
     * [Water drop](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Water-Drop-(Dropper))
     * [Quakecraft](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Quakecraft)
+    * [Paintball](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Paintball)
     * [KoTH](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-KoTH)
     * [Fish Slap](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Fish-slap)
     * [Hoe hoe hoe](https://github.com/Adri1711/RandomEventsWiki/wiki/Setup-Hoe-hoe-hoe)
